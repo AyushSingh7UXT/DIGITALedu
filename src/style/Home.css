@@ -1,0 +1,81 @@
+.homepage {
+  position: relative;
+  min-height: 95svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+  padding: 80px 24px;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(10, 25, 47, 0.72) 0%,
+      rgba(10, 25, 47, 0.62) 60%,
+      rgba(10, 25, 47, 0.78) 100%
+    ),
+    url("../assets/Home.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #0a192f;
+}
+
+.homepage h1 {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  color: #ffffff;
+  max-width: 18ch;
+}
+
+.homepage h1 p {
+  color: rgb(25, 191, 229);
+    font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  max-width: 18ch;
+}
+
+.homepage p {
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  font-weight: 500;
+  line-height: 1.6;
+  color: rgba(241, 245, 249, 0.9);
+  max-width: 58ch;
+  padding: 0;
+}
+
+.home-button {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.home-button button {
+  background-color: rgb(25, 191, 229);
+  padding: 12px 22px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #061826;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.home-button button:hover {
+  background-color: rgb(18, 165, 200);
+  transform: translateY(-1px);
+}
+
+
+.home-button button:last-child {
+  background-color: rgba(10, 25, 47, 0.45);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
